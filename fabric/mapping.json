@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "collection": "DemoPostedInvoiceHeaders",
+    "date": "InvoiceDate",
+    "invoice": ["InvoiceNumber"],
+    "fields": {"company":"dataAreaId", "currency":"CurrencyCode", "amount":"NetAmount"}
+  },
+  "lines": {
+    "collection": "DemoPostedInvoiceLines",
+    "date": "InvoiceDate",
+    "invoice": ["InvoiceNumber"],
+    "line": ["LineNumber"],
+    "fields": {"company":"dataAreaId", "currency":"CurrencyCode", "amount":"LineNetAmount", "item":"ItemNumber"}
+  }
+}
