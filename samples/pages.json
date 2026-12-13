@@ -1,0 +1,104 @@
+{
+  "opening": {
+    "Headers": {
+      "value": [
+        {
+          "company": "DE01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "1200"
+        },
+        {
+          "company": "NL01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "800"
+        }
+      ]
+    },
+    "Lines": {
+      "value": [
+        {
+          "company": "DE01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "1100",
+          "line": "1",
+          "item": "Brake discs"
+        }
+      ],
+      "@odata.nextLink": "/data/Lines2"
+    },
+    "Lines2": {
+      "value": [
+        {
+          "company": "NL01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "800",
+          "line": "1",
+          "item": "Alternator"
+        },
+        {
+          "company": "NL01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "100",
+          "line": "2",
+          "item": "Oil filter"
+        }
+      ]
+    }
+  },
+  "corrected": {
+    "Headers": {
+      "value": [
+        {
+          "company": "DE01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "1200"
+        },
+        {
+          "company": "NL01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "800"
+        }
+      ]
+    },
+    "Lines": {
+      "value": [
+        {
+          "company": "DE01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "1100",
+          "line": "1",
+          "item": "Brake discs"
+        },
+        {
+          "company": "DE01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "100",
+          "line": "2",
+          "item": "Brake pads"
+        }
+      ],
+      "@odata.nextLink": "/data/Lines2"
+    },
+    "Lines2": {
+      "value": [
+        {
+          "company": "NL01",
+          "invoice": "INV-1042",
+          "currency": "EUR",
+          "amount": "800",
+          "line": "1",
+          "item": "Alternator"
+        }
+      ]
+    }
+  }
+}
